@@ -28,3 +28,6 @@ _*.png
 /widget-*.png
 /appwidget.txt
 /revdatastore.bin
+
+# 本地视频制作工作区（成片单独交付，不进源码仓库）
+/video/

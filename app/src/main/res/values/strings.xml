@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">今天吃什么</string>
+    <string name="widget_label">今天吃什么 · 今日推荐</string>
+    <string name="widget_description">随机推荐一道菜。点「换一个」立即换菜，点卡片打开首页。</string>
+</resources>

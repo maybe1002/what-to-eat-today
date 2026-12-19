@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# IDE
+.idea/
+
+# Kotlin / Gradle 工具缓存
+.kotlin/
+
+# 本地交付物与调试产物（不纳入源码仓库，APK 走 Releases）
+/deliverables/
+_*.png
+/widget-ui*.xml
+/widget-*.txt
+/widget-*.png
+/appwidget.txt
+/revdatastore.bin
